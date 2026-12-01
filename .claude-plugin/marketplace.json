@@ -1,0 +1,5 @@
+{
+  "name": "claude-token-viewer",
+  "owner": { "name": "NLBoa" },
+  "plugins": [{ "name": "token-viewer", "source": "./" }]
+}

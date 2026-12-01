@@ -1,0 +1,40 @@
+{
+  "name": "token-viewer",
+  "version": "0.2.0",
+  "description": "A Tokens pane inside Claude: total, average and monthly token usage with charts.",
+  "types": "./types/index.d.ts",
+  "userConfig": {
+    "startAs": {
+      "type": "string",
+      "title": "Show at session start",
+      "description": "How the Tokens pane appears when a session starts: as a panel beside the chat, as a small widget, or closed until you type /tokens.",
+      "options": [
+        "panel",
+        "widget",
+        "closed"
+      ],
+      "default": "panel"
+    },
+    "defaultView": {
+      "type": "string",
+      "title": "Default view",
+      "description": "The view the Tokens pane opens on.",
+      "options": [
+        "overview",
+        "monthly",
+        "models"
+      ],
+      "default": "overview"
+    },
+    "countCacheReads": {
+      "type": "boolean",
+      "title": "Count cache reads",
+      "description": "Whether totals include cache reads, which are most of the tokens in a long session. The pane's own switch changes this for the session.",
+      "default": true
+    }
+  },
+  "author": {
+    "name": "NLBoa"
+  },
+  "repository": "https://github.com/NLBoa/claude-token-viewer"
+}
